@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01",
+    "query": "¿Cómo solicito vacaciones y con cuánta anticipación debo pedirlas?",
+    "expected_intent": "hr"
+  },
+  {
+    "id": "q02",
+    "query": "¿Cuál es el proceso para reportar una ausencia por enfermedad?",
+    "expected_intent": "hr"
+  },
+  {
+    "id": "q03",
+    "query": "Olvidé mi contraseña corporativa, ¿cómo la restablezco?",
+    "expected_intent": "tech"
+  },
+  {
+    "id": "q04",
+    "query": "¿Qué debo hacer si sospecho de un correo de phishing?",
+    "expected_intent": "tech"
+  },
+  {
+    "id": "q05",
+    "query": "¿Cómo me conecto de forma segura a la VPN de la empresa?",
+    "expected_intent": "tech"
+  },
+  {
+    "id": "q06",
+    "query": "¿Cuál es la diferencia entre flujo de caja y utilidad neta?",
+    "expected_intent": "finance"
+  },
+  {
+    "id": "q07",
+    "query": "¿Qué información mínima debe tener una factura para estar completa?",
+    "expected_intent": "finance"
+  },
+  {
+    "id": "q08",
+    "query": "¿Cómo se prepara un presupuesto mensual para controlar gastos?",
+    "expected_intent": "finance"
+  },
+  {
+    "id": "q09",
+    "query": "Necesito orientación sobre teletrabajo y seguridad digital en casa.",
+    "expected_intent": "hr"
+  },
+  {
+    "id": "q10",
+    "query": "Tengo dudas sobre horas extra y su impacto en la nómina.",
+    "expected_intent": "hr"
+  },
+  {
+    "id": "q11",
+    "query": "¿Qué controles básicos recomienda TI para proteger cuentas corporativas?",
+    "expected_intent": "tech"
+  },
+  {
+    "id": "q12",
+    "query": "¿Qué indicadores financieros básicos sirven para evaluar liquidez?",
+    "expected_intent": "finance"
+  }
+]

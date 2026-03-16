@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+.env
+.env.local
+.env.development
+.env.production
+*.pem
+*.key
+secrets.json
+credentials.json
+serviceAccountKey.json

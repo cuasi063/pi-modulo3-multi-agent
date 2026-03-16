@@ -1,0 +1,23 @@
+{
+  "domains": [
+    {
+      "domain": "hr",
+      "num_docs": 10,
+      "num_chunks": 575,
+      "vectorstore_dir": "E:\\Info\\Curso AI Engineering Henry\\Modulo3\\PI_Modulo3\\vectorstores\\hr"
+    },
+    {
+      "domain": "tech",
+      "num_docs": 12,
+      "num_chunks": 569,
+      "vectorstore_dir": "E:\\Info\\Curso AI Engineering Henry\\Modulo3\\PI_Modulo3\\vectorstores\\tech"
+    },
+    {
+      "domain": "finance",
+      "num_docs": 12,
+      "num_chunks": 286,
+      "vectorstore_dir": "E:\\Info\\Curso AI Engineering Henry\\Modulo3\\PI_Modulo3\\vectorstores\\finance"
+    }
+  ],
+  "total_chunks": 1430
+}

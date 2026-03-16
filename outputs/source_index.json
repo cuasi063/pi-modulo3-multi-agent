@@ -1,0 +1,212 @@
+{
+  "hr": [
+    {
+      "title": "Recursos humanos",
+      "file": "data/hr_docs/01_recursos-humanos.md",
+      "source_url": "https://es.wikipedia.org/wiki/Recursos_humanos",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Derecho laboral",
+      "file": "data/hr_docs/02_derecho-laboral.md",
+      "source_url": "https://es.wikipedia.org/wiki/Derecho_laboral",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Teletrabajo",
+      "file": "data/hr_docs/03_teletrabajo.md",
+      "source_url": "https://es.wikipedia.org/wiki/Teletrabajo",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Vacaciones",
+      "file": "data/hr_docs/04_vacaciones.md",
+      "source_url": "https://es.wikipedia.org/wiki/Vacaciones",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Nómina",
+      "file": "data/hr_docs/05_nómina.md",
+      "source_url": "https://es.wikipedia.org/wiki/Nómina",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Cultura organizacional",
+      "file": "data/hr_docs/06_cultura-organizacional.md",
+      "source_url": "https://es.wikipedia.org/wiki/Cultura_organizacional",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Evaluación del desempeño",
+      "file": "data/hr_docs/07_evaluación-del-desempeño.md",
+      "source_url": "https://es.wikipedia.org/wiki/Evaluación_del_desempeño",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Salud laboral",
+      "file": "data/hr_docs/08_salud-laboral.md",
+      "source_url": "https://es.wikipedia.org/wiki/Seguridad_y_salud_laboral",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Productividad laboral",
+      "file": "data/hr_docs/09_productividad-laboral.md",
+      "source_url": "https://es.wikipedia.org/wiki/Productividad",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Entrevista de trabajo",
+      "file": "data/hr_docs/10_entrevista-de-trabajo.md",
+      "source_url": "https://es.wikipedia.org/wiki/Entrevista_de_trabajo",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Soporte técnico",
+      "file": "data/tech_docs/01_soporte-técnico.md",
+      "source_url": "https://es.wikipedia.org/wiki/Soporte_técnico",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Ciberseguridad",
+      "file": "data/tech_docs/02_ciberseguridad.md",
+      "source_url": "https://es.wikipedia.org/wiki/Seguridad_informática",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Seguridad informática",
+      "file": "data/tech_docs/03_seguridad-informática.md",
+      "source_url": "https://es.wikipedia.org/wiki/Seguridad_informática",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Phishing",
+      "file": "data/tech_docs/04_phishing.md",
+      "source_url": "https://es.wikipedia.org/wiki/Phishing",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Autenticación de dos factores",
+      "file": "data/tech_docs/05_autenticación-de-dos-factores.md",
+      "source_url": "https://es.wikipedia.org/wiki/Autenticación_de_múltiples_factores",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Red privada virtual",
+      "file": "data/tech_docs/06_red-privada-virtual.md",
+      "source_url": "https://es.wikipedia.org/wiki/Red_privada_virtual",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Contraseña",
+      "file": "data/tech_docs/07_contraseña.md",
+      "source_url": "https://es.wikipedia.org/wiki/Contraseña",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Copia de seguridad",
+      "file": "data/tech_docs/08_copia-de-seguridad.md",
+      "source_url": "https://es.wikipedia.org/wiki/Copia_de_seguridad",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Gestión de incidentes",
+      "file": "data/tech_docs/09_gestión-de-incidentes.md",
+      "source_url": "https://es.wikipedia.org/wiki/Gestión_de_incidentes",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Mesa de ayuda",
+      "file": "data/tech_docs/10_mesa-de-ayuda.md",
+      "source_url": "https://es.wikipedia.org/wiki/Mesa_de_ayuda",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Control de acceso",
+      "file": "data/tech_docs/11_control-de-acceso.md",
+      "source_url": "https://es.wikipedia.org/wiki/Control_de_acceso",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Ingeniería social (seguridad informática)",
+      "file": "data/tech_docs/12_ingeniería-social-seguridad-informática.md",
+      "source_url": "https://es.wikipedia.org/wiki/Ingeniería_social_(seguridad_informática)",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    }
+  ],
+  "finance": [
+    {
+      "title": "Finanzas corporativas",
+      "file": "data/finance_docs/01_finanzas-corporativas.md",
+      "source_url": "https://es.wikipedia.org/wiki/Finanzas_corporativas",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Flujo de caja",
+      "file": "data/finance_docs/02_flujo-de-caja.md",
+      "source_url": "https://es.wikipedia.org/wiki/Flujo_de_caja",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Presupuesto",
+      "file": "data/finance_docs/03_presupuesto.md",
+      "source_url": "https://es.wikipedia.org/wiki/Presupuesto",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Factura",
+      "file": "data/finance_docs/04_factura.md",
+      "source_url": "https://es.wikipedia.org/wiki/Factura",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Contabilidad",
+      "file": "data/finance_docs/05_contabilidad.md",
+      "source_url": "https://es.wikipedia.org/wiki/Contabilidad",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Balance general",
+      "file": "data/finance_docs/06_balance-general.md",
+      "source_url": "https://es.wikipedia.org/wiki/Balance_general",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Estado de resultados",
+      "file": "data/finance_docs/07_estado-de-resultados.md",
+      "source_url": "https://es.wikipedia.org/wiki/Estado_de_resultados",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Liquidez",
+      "file": "data/finance_docs/08_liquidez.md",
+      "source_url": "https://es.wikipedia.org/wiki/Liquidez",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Rentabilidad",
+      "file": "data/finance_docs/09_rentabilidad.md",
+      "source_url": "https://es.wikipedia.org/wiki/Rentabilidad",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Activo",
+      "file": "data/finance_docs/10_activo.md",
+      "source_url": "https://es.wikipedia.org/wiki/Activo",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Pasivo",
+      "file": "data/finance_docs/11_pasivo.md",
+      "source_url": "https://es.wikipedia.org/wiki/Pasivo",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    },
+    {
+      "title": "Impuesto sobre el valor añadido",
+      "file": "data/finance_docs/12_impuesto-sobre-el-valor-añadido.md",
+      "source_url": "https://es.wikipedia.org/wiki/Impuesto_al_valor_agregado",
+      "fetched_at": "2026-03-16T08:05:20.369738+00:00"
+    }
+  ]
+}

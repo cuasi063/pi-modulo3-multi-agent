@@ -1,0 +1,404 @@
+{
+  "total_runs": 12,
+  "routing_hits": 11,
+  "routing_accuracy": 0.9167,
+  "generated_at": "2026-03-16T08:23:22.340466+00:00",
+  "runs": [
+    {
+      "run_id": "run_001",
+      "timestamp": "2026-03-16T08:17:20.810566Z",
+      "query": "¿Cómo solicito vacaciones y con cuánta anticipación debo pedirlas?",
+      "expected_intent": "hr",
+      "predicted_intent": "hr",
+      "routing_confidence": 0.99,
+      "final_answer": "No hay información suficiente en el contexto recuperado para decir exactamente cómo debes solicitar vacaciones ni con cuánta anticipación en tu caso concreto. El material disponible describe qué son las vacaciones, su remuneración y algunas reglas generales (por ejemplo, en Costa Rica corresponde 2 semanas por cada 50 semanas trabajadas; el empleador puede definir días de asueto y reglas de acumulación; si te despiden sin haberlas gozado se liquidan como \"vacaciones proporcionales\"), pero no especifica el procedimiento interno ni los plazos de aviso que aplican en una empresa determinada.\n\nPara poder darte una respuesta precisa, necesito que me confirmes:\n- País o jurisdicción laboral aplicable.\n- Si tienes un reglamento interno, convenio colectivo o cláusula en tu contrato sobre vacaciones (puedes copiar el pasaje relevante).\n- Si prefieres una solicitud formal por escrito, correo electrónico o trámite a través de un sistema interno.\n\nSi me das alguno de esos datos, puedo:\n- Indicar el plazo de anticipación típico según la ley local (si aplica).\n- Redactar un modelo de solicitud de vacaciones ajustado a tu caso.\n- Explicar cómo manejar solapamientos con otros compañeros o acumulación de días.\n\n[fuente: hr_docs/02_derecho-laboral.md]  \n[fuente: hr_docs/04_vacaciones.md]",
+      "retrieved_docs": [
+        {
+          "source": "hr_docs/02_derecho-laboral.md",
+          "score": 0.401,
+          "snippet": "=== Vacaciones y feriados === Las vacaciones corresponden a una determinada cantidad de tiempo que el trabajador puede ausentarse de su trabajo, sin dejar de percibir su remuneración, por un acumulado de horas laboradas. Por ejemplo, en el ordenamiento costarricense, el trabajado"
+        },
+        {
+          "source": "hr_docs/04_vacaciones.md",
+          "score": 0.3922,
+          "snippet": "En el caso particular de un trabajador que fuese despedido sin haber gozado su periodo vacacional corresponde liquidárselas bajo el concepto de \"vacaciones proporcionales\" en lugar de \"vacaciones no gozadas\" a fin de evitar inconvenientes legales.[cita requerida]"
+        },
+        {
+          "source": "hr_docs/04_vacaciones.md",
+          "score": 0.3785,
+          "snippet": "En ciertos países, el empleador de un trabajador puede definir los días de asueto de sus empleados, como también la posibilidad de la acumulación de días si en un año no se toman o si se toman sólo parcialmente. Por lo general, mientras el empleado se encuentra de vacaciones se l"
+        },
+        {
+          "source": "hr_docs/04_vacaciones.md",
+          "score": 0.3538,
+          "snippet": "Las vacaciones​  o satis​ comprenden el período en el que cesa una actividad habitual.​ De las vacaciones disfrutan principalmente quienes trabajan o estudian​ y utilizan ese tiempo libre para realizar actividades recreativas, salir de la rutina o simplemente descansar. Las vacac"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 9
+    },
+    {
+      "run_id": "run_002",
+      "timestamp": "2026-03-16T08:17:49.256710Z",
+      "query": "¿Cuál es el proceso para reportar una ausencia por enfermedad?",
+      "expected_intent": "hr",
+      "predicted_intent": "hr",
+      "routing_confidence": 0.95,
+      "final_answer": "El contexto disponible no incluye un procedimiento paso a paso para reportar una ausencia por enfermedad en la empresa. Para poder darte un proceso concreto necesito más información sobre la política interna de tu empresa o el convenio aplicable.\n\nLo que sí aporta el contexto y puede ser relevante:\n- La nómina y la Seguridad Social: en caso de baja por enfermedad, el salario se calcula como un porcentaje legal de la base de cotización del periodo anterior; en accidentes y maternidad hay tratamientos específicos (en muchos convenios se respeta el 100% del salario) y el pago delegado lo gestiona la Seguridad Social a través del empresario [fuente: hr_docs/05_nómina.md].  \n- Obligaciones del empleador en materia de salud ocupacional: el empleador debe asegurar contra riesgos, investigar y denunciar accidentes/ enfermedades profesionales y proteger la salud física y mental del trabajador [fuente: hr_docs/02_derecho-laboral.md].  \n- Teletrabajo: los empleadores responsables deben evaluar el ambiente laboral en casa y detectar riesgos ergonómicos y psicosociales, lo que puede influir en cómo se gestiona y comunica una baja en modalidad de teletrabajo [fuente: hr_docs/03_teletrabajo.md].\n\nPara poder indicarte el proceso completo, por favor facilita alguno de los siguientes datos:\n1) ¿Eres empleado/a o responsable de RR. HH.?  \n2) ¿La empresa tiene un procedimiento interno escrito (manual, intranet, convenio) que puedas compartir?  \n3) ¿Se trata de una baja por enfermedad común, accidente laboral o maternidad/paternidad?  \n4) ¿Trabajas presencialmente o en teletrabajo?  \n5) ¿Necesitas el texto para comunicar la ausencia (ej. correo o llamada) o el procedimiento administrativo (documentación y plazos)?\n\nCon esa información podré darte el procedimiento concreto adaptado a tu caso. [fuente: hr_docs/05_nómina.md] [fuente: hr_docs/02_derecho-laboral.md] [fuente: hr_docs/03_teletrabajo.md]",
+      "retrieved_docs": [
+        {
+          "source": "hr_docs/05_nómina.md",
+          "score": 0.2508,
+          "snippet": "Contingencias comunes: 4,7% de la Base de Cotización por Contingencias Comunes. En caso de baja por enfermedad, el salario a percibir es un porcentaje legal (ver regla dictada por la ley) de la base de cotización del mes (o días) anterior al día efectivo de la baja multiplicado p"
+        },
+        {
+          "source": "hr_docs/05_nómina.md",
+          "score": 0.2093,
+          "snippet": "recuperación. La baja por maternidad cobra también el 100 del sueldo. El completo por enfermedad común o profesional, accidente o maternidad, es un pago delegado por orden de la seguridad social que realiza el empresario en la nómina, importe que minora del pago total en el  bole"
+        },
+        {
+          "source": "hr_docs/03_teletrabajo.md",
+          "score": 0.172,
+          "snippet": "Los empleadores responsables con la salud laboral de sus empleados en teletrabajo, deben tener un equipo técnico que evalué el ambiente laboral en casa, observando los aspectos ergonómicos del mobiliario y el equipo tecnológico, la conducta ante la modalidad de trabajo, el entorn"
+        },
+        {
+          "source": "hr_docs/02_derecho-laboral.md",
+          "score": 0.171,
+          "snippet": "=== Seguridad laboral === Lo relacionado con la salud ocupacional es de interés público. La salud ocupacional tiene como objetivo la seguridad física y mental del trabajador, así como protegerlo contra riesgos. Los empleadores tienen las siguientes obligaciones:  Asegurar contra"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_003",
+      "timestamp": "2026-03-16T08:18:26.378210Z",
+      "query": "Olvidé mi contraseña corporativa, ¿cómo la restablezco?",
+      "expected_intent": "tech",
+      "predicted_intent": "tech",
+      "routing_confidence": 0.95,
+      "final_answer": "No tengo en el contexto el procedimiento específico de tu empresa para restablecer contraseñas, por lo que no puedo darte pasos exactos para tu caso. Necesito que me digas qué sistema o servicio quieres restablecer (correo corporativo, acceso a la VPN, cuenta de Windows/Active Directory, SSO, etc.) y si tienes disponible alguna opción de \"Olvidé mi contraseña\" o un enlace/portal de restablecimiento.\n\nMientras tanto, según el contexto disponible, ten en cuenta estas reglas generales seguras al restablecer una contraseña:\n\n- Usa siempre el mecanismo de cambio/restablecimiento provisto por el sistema (si existe). El sistema debe proveer una manera segura de cambiar la contraseña.  \n- Asegúrate de que la entrada del nuevo password se haga por un canal cifrado (por ejemplo, HTTPS); si la nueva contraseña se introduce por un canal no cifrado, la seguridad puede perderse antes de que se guarde.  \n- No reveles la nueva contraseña a empleados de confianza: si la contraseña fue revelada a otra persona, se pierde gran parte del beneficio de seguridad.  \n- No aceptes recibir tu contraseña en texto plano por correo electrónico: algunas páginas lo hacen pero es inseguro.  \n- Evita prácticas inducidas por políticas de cambio muy frecuentes (olvido, anotarla en papel, reutilizar contraseñas anteriores), ya que anulan el beneficio de seguridad.\n\nSi me confirmas qué servicio necesitas restablecer y qué opciones tienes (portal de autoservicio, enlace recibido por correo, mensaje de soporte, sospecha de compromiso), te doy pasos concretos basados en esa información.\n\n[fuente: tech_docs/07_contraseña.md]",
+      "retrieved_docs": [
+        {
+          "source": "tech_docs/07_contraseña.md",
+          "score": 0.3198,
+          "snippet": "=== Procedimientos para cambiar las contraseñas === Usualmente, un sistema debe proveer una manera de cambiar una contraseña, ya sea porque el usuario sospeche que la contraseña actual ha (o ha sido) descubierto, o como medida de precaución. Si la nueva contraseña es introducida"
+        },
+        {
+          "source": "tech_docs/07_contraseña.md",
+          "score": 0.2774,
+          "snippet": "=== Método de retransmisión de la contraseña al usuario ==="
+        },
+        {
+          "source": "tech_docs/07_contraseña.md",
+          "score": 0.2501,
+          "snippet": "# Contraseña  Dominio: tech Fuente: https://es.wikipedia.org/wiki/Contraseña Fecha de consulta: 2026-03-16T08:05:20.369738+00:00  ## Contenido"
+        },
+        {
+          "source": "tech_docs/07_contraseña.md",
+          "score": 0.2276,
+          "snippet": "Forzar cambios de contraseña frecuentemente hace que los usuarios tiendan a olvidar cual es la contraseña actual, y por esto se da la consecuente tentación de escribir las claves en lugares a la vista o que reutilicen contraseñas anteriores, lo cual niega cualquier beneficio de s"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_004",
+      "timestamp": "2026-03-16T08:19:03.148111Z",
+      "query": "¿Qué debo hacer si sospecho de un correo de phishing?",
+      "expected_intent": "tech",
+      "predicted_intent": "tech",
+      "routing_confidence": 0.95,
+      "final_answer": "Si sospechas de un correo de phishing, sigue estas indicaciones basadas en la información disponible:\n\n- No uses el enlace que aparece en el mensaje. En lugar de eso, contacta con la compañía que supuestamente envía el correo o escribe manualmente en la barra de direcciones la dirección web del sitio seguro para comprobar tu cuenta.  \n- Fíjate en el saludo y en cómo te nombran: muchas empresas (por ejemplo eBay o PayPal) siempre se dirigen a sus clientes por su nombre de usuario; un saludo genérico (p. ej. «Querido miembro de eBay») es indicio de phishing.  \n- Ten presente que los atacantes intentan evadir los filtros anti-phishing (que buscan palabras clave) usando técnicas como incrustar el texto en imágenes para evitar la detección.  \n- Debido al aumento de incidentes, se requieren métodos adicionales de protección; existen campañas, leyes y medidas técnicas orientadas a prevenir y detectar phishing.\n\nSi necesitas más orientación específica (por ejemplo, confirmar si un correo concreto es phishing), proporciona más detalles del mensaje. [fuente: tech_docs/04_phishing.md]",
+      "retrieved_docs": [
+        {
+          "source": "tech_docs/04_phishing.md",
+          "score": 0.4875,
+          "snippet": "Un usuario al que se le contacta mediante un mensaje electrónico y se le hace mención sobre la necesidad de \"verificar\" una cuenta electrónica puede o bien contactar con la compañía que supuestamente le envía el mensaje, o puede escribir la dirección web de un sitio web seguro en"
+        },
+        {
+          "source": "tech_docs/04_phishing.md",
+          "score": 0.4733,
+          "snippet": "A quien realiza el phishing se le llama phisher.​ Dado el creciente número de denuncias de incidentes relacionados con el phishing, se requieren métodos adicionales de protección. Se han realizado intentos con leyes que castigan la práctica y campañas para prevenir a los usuarios"
+        },
+        {
+          "source": "tech_docs/04_phishing.md",
+          "score": 0.4442,
+          "snippet": "Phising con evasión de filtros. Los mecanismos 'Anti-Phishing' y 'Anti-malware' disponen de mecanismos para detectar ataques. Por ejemplo: Conocen las palabras clave que deben buscar en correos electrónicos para detectar ataques de phishing. Para evadir esos filtros los atacantes"
+        },
+        {
+          "source": "tech_docs/04_phishing.md",
+          "score": 0.4362,
+          "snippet": "Phishing es un término informático que distingue a un conjunto de técnicas que persiguen el engaño a una víctima ganándose su confianza haciéndose pasar por una persona, empresa o servicio de confianza (suplantación de identidad de tercero de confianza), para manipularla y hacer"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_005",
+      "timestamp": "2026-03-16T08:19:35.730714Z",
+      "query": "¿Cómo me conecto de forma segura a la VPN de la empresa?",
+      "expected_intent": "tech",
+      "predicted_intent": "tech",
+      "routing_confidence": 0.98,
+      "final_answer": "Puedo darte las pautas generales que se extraen del documento proporcionado, pero el contexto no contiene instrucciones paso a paso ni datos específicos de tu empresa (dirección del servidor, cliente VPN, credenciales ni método exacto de autenticación). Necesito esos datos para darte instrucciones concretas. A continuación indico lo que sí está especificado en el contexto y las acciones generales que debes seguir para conectarte de forma segura:\n\nPautas generales (seguras) según el documento:\n- Verificación de identidad: la VPN debe verificar la identidad de los usuarios y evitar el acceso de quienes no estén autorizados. Asegúrate de usar las credenciales o el método de autenticación que tu empresa exige.  \n- Cifrado de datos en tránsito: los datos transmitidos por Internet deben cifrarse. El documento menciona algoritmos simétricos como DES, 3DES y AES (AES128, AES192, AES256). Confirma con tu área de seguridad qué algoritmo/versión se usa en la VPN de la empresa.  \n- Administración de claves: las VPN deben actualizar las claves de cifrado para los usuarios. Comprueba que la política de la empresa aplica rotación/actualización de claves. También aparece un nuevo algoritmo de seguridad llamado SEAL; verifica si tu empresa lo emplea.  \n- Conexión y túnel: el servidor VPN de la sede acepta conexiones desde sitios remotos a través de Internet y establece un túnel VPN; una vez autenticado, tendrás acceso similar al de la red local de la empresa.\n\nQué necesito para darte pasos concretos:\n- Sistema operativo y versión (Windows, macOS, Linux, iOS, Android).  \n- Cliente VPN que usa tu empresa (nombre/version) o si usas el cliente nativo.  \n- Método de autenticación que te asignaron (usuario/contraseña, certificados, token, SEAL, etc.).  \n- Dirección o nombre del servidor VPN y si tu empresa ya te proporcionó instrucciones/archivos de configuración.  \n- Si necesitas instalar el cliente o sólo configurar uno ya instalado.\n\nSi me confirmas esos datos, te doy la guía detallada y los comandos/pasos precisos para conectarte de forma segura.\n\n[fuente: tech_docs/06_red-privada-virtual.md]",
+      "retrieved_docs": [
+        {
+          "source": "tech_docs/06_red-privada-virtual.md",
+          "score": 0.4797,
+          "snippet": "== Requisitos básicos == Identificación de usuario: las VPN deben verificar la identidad de los usuarios y evitar el acceso de aquellos que no se encuentren autorizados. Cifrado de datos: los datos que se van a transmitir a través de la red pública (Internet), deben cifrarse, par"
+        },
+        {
+          "source": "tech_docs/06_red-privada-virtual.md",
+          "score": 0.4795,
+          "snippet": "Este esquema se utiliza para conectar oficinas remotas con la sede central de la organización. El servidor VPN, que posee un vínculo permanente a Internet, acepta las conexiones vía Internet provenientes de los sitios y establece el túnel VPN. Los servidores de las sucursales se"
+        },
+        {
+          "source": "tech_docs/06_red-privada-virtual.md",
+          "score": 0.4548,
+          "snippet": "== Ventajas == Integridad, confidencialidad y seguridad de datos. Las VPN reducen los costos y son sencillas de usar.​ Protege la información relevante de tu ordenador como podría ser la dirección IP desde la cual estás accediendo. Se establecen conexiones más sencillas entre lug"
+        },
+        {
+          "source": "tech_docs/06_red-privada-virtual.md",
+          "score": 0.4387,
+          "snippet": "== Tipos de VPN == Básicamente existen cuatro arquitecturas de conexión VPN:   === VPN de acceso remoto === Es quizás el modelo más usado actualmente, y consiste en usuarios que se conectan con la empresa desde sitios remotos (oficinas comerciales, domicilios, hoteles, aviones pr"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 7
+    },
+    {
+      "run_id": "run_006",
+      "timestamp": "2026-03-16T08:20:10.800989Z",
+      "query": "¿Cuál es la diferencia entre flujo de caja y utilidad neta?",
+      "expected_intent": "finance",
+      "predicted_intent": "finance",
+      "routing_confidence": 0.95,
+      "final_answer": "Breve respuesta:\n\n- Utilidad neta (beneficio neto): es la medida contable del resultado económico de un periodo (los beneficios después de gastos e impuestos).  \n- Flujo de caja (cash flow): son las entradas y salidas reales de efectivo en un periodo; mide la liquidez disponible.\n\nDiferencias clave (según el contexto):\n- Liquidez vs. rentabilidad: ser rentable (tener utilidad neta positiva) no garantiza tener efectivo disponible; el flujo de caja permite detectar problemas de liquidez.  \n- Incluye o excluye partidas no monetarias: el flujo de caja incorpora el efecto real en dinero y suele ajustarse sumando las partidas no en efectivo que reducen la utilidad contable. En el contexto dado: Flujo de caja = Beneficios netos + Amortizaciones + Provisiones.  \n- Alcance: el flujo de caja se puede desglosar en operacionales, de inversión y de financiamiento, según el origen de las entradas y salidas.\n\nSi quieres, puedo mostrar un ejemplo numérico sencillo que ilustre cómo una empresa puede tener utilidad neta positiva pero flujo de caja negativo.  \n\n[fuente: finance_docs/02_flujo-de-caja.md]",
+      "retrieved_docs": [
+        {
+          "source": "finance_docs/02_flujo-de-caja.md",
+          "score": 0.483,
+          "snippet": "# Flujo de caja  Dominio: finance Fuente: https://es.wikipedia.org/wiki/Flujo_de_caja Fecha de consulta: 2026-03-16T08:05:20.369738+00:00  ## Contenido  En finanzas y contabilidad, se entiende por flujo de caja​ (en inglés: cash flow), flujo de finanzas, o recursos generados,​ el"
+        },
+        {
+          "source": "finance_docs/02_flujo-de-caja.md",
+          "score": 0.4328,
+          "snippet": "Problemas de liquidez. El ser rentable no significa necesariamente poseer liquidez. Una compañía puede tener problemas de efectivo, aun siendo rentable. Por lo tanto, permite anticipar los saldos en dinero. Para analizar la viabilidad de proyectos de inversión, los flujos de fond"
+        },
+        {
+          "source": "finance_docs/02_flujo-de-caja.md",
+          "score": 0.4233,
+          "snippet": "Flujos de caja de inversión: efectivo recibido o expendido considerando los gastos en inversión de capital que beneficiarán el negocio a futuro. (Ej: la compra de maquinaria nueva, inversiones o adquisiciones.) Flujos de caja de financiamiento: efectivo recibido o expendido como"
+        },
+        {
+          "source": "finance_docs/02_flujo-de-caja.md",
+          "score": 0.4197,
+          "snippet": "Flujo de caja = Beneficios netos + Amortizaciones + Provisiones"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_007",
+      "timestamp": "2026-03-16T08:20:41.050143Z",
+      "query": "¿Qué información mínima debe tener una factura para estar completa?",
+      "expected_intent": "finance",
+      "predicted_intent": "finance",
+      "routing_confidence": 0.95,
+      "final_answer": "Según el contexto proporcionado, una factura completa debe contener como mínimo:\n\n- Número y serie de la factura (numeración correlativa, pudiendo existir series distintas).  \n- Lugar y fecha de emisión (fecha de devengo).  \n- Datos del proveedor (nombre/razón social y NIF).  \n- Datos del comprador (nombre/razón social y NIF).  \n- Descripción de la operación: denominación detallada y cantidad de los bienes o servicios suministrados.  \n- Precio unitario y importe total de la operación; deben constar también gastos anexos (embalaje, transporte e intereses por pagos aplazados, si procede).  \n- Tipo impositivo y cuota (IVA aplicado) y la correspondiente cuantía.\n\nPara facturas simplificadas (cuando proceda) la información mínima exigida es más reducida: datos del expedidor, bienes entregados y la contraprestación total (el comprador solo debe figurar si va a ejercer la deducción del IVA).\n\n[fuente: finance_docs/04_factura.md]",
+      "retrieved_docs": [
+        {
+          "source": "finance_docs/04_factura.md",
+          "score": 0.5874,
+          "snippet": "=== Simplificada === Las facturas simplificadas documentan la entrega de productos o provisión de servicios y contienen un número reducido de datos, prescindiendo de los que identifican al comprador (tickets o recibos), aunque si el comprador desea ejercer el derecho a la deducci"
+        },
+        {
+          "source": "finance_docs/04_factura.md",
+          "score": 0.5683,
+          "snippet": "Número y serie de la factura: la numeración debe ser correlativa, aunque pueden establecerse series distintas. Lugar y fecha de emisión de la factura. Nombre y apellidos o razón social y número de identificación fiscal (NIF) del proveedor. Nombre y apellidos o razón social y núme"
+        },
+        {
+          "source": "finance_docs/04_factura.md",
+          "score": 0.4949,
+          "snippet": "Una factura, factura de compra o factura comercial, es un documento mercantil que refleja toda la información de una operación de compraventa. La información fundamental que aparece en una factura debe reflejar la entrega de un producto o la provisión de un servicio, junto a la f"
+        },
+        {
+          "source": "finance_docs/04_factura.md",
+          "score": 0.4899,
+          "snippet": "Las facturas tienen tres copias y llevan el membrete de la empresa que vende, y legalmente según el SII son de color amarillo, celeste y rosado. Además, en la factura deben aparecer los datos del expedidor y del destinatario, el detalle de los productos y servicios suministrados,"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_008",
+      "timestamp": "2026-03-16T08:21:13.634120Z",
+      "query": "¿Cómo se prepara un presupuesto mensual para controlar gastos?",
+      "expected_intent": "finance",
+      "predicted_intent": "finance",
+      "routing_confidence": 0.95,
+      "final_answer": "Puedo responder con la información disponible. A continuación, pasos basados en el material proporcionado para preparar un presupuesto mensual orientado a controlar gastos:\n\n1. Definir el período: formule el presupuesto por mes (el presupuesto de caja se prepara en periodos cortos como meses o trimestres).  \n2. Partir de los gastos y costos: comience por listar todos los gastos y costos en que incurrirá la actividad; se recomienda iniciar por los gastos porque son los elementos de los que se tiene mayor certeza.  \n3. Segmentar en rubros presupuestales: agrupe cada gasto en “rubros presupuestales” detallados; entre más detallada la segmentación, mayor control financiero y administrativo.  \n4. Estimar montos para cada rubro: haga una estimación prevista de los fondos necesarios para cada rubro durante el mes.  \n5. Proyectar los ingresos: una vez estimados los gastos, proyecte los ingresos esperados para el mismo periodo (ventas, recuperaciones de cartera, ingresos financieros, etc.).  \n6. Preparar el presupuesto de caja (si aplica): consolide las entradas y salidas de fondos (caja, bancos, valores líquidos) para visualizar la liquidez mensual y prever necesidades o excesos de efectivo.  \n7. Usar el presupuesto como herramienta de control: mensualmente compare resultados reales con los presupuestados (control presupuestario) para verificar logros y corregir desviaciones; los presupuestos son útiles tanto en función preventiva como correctiva.\n\nSi desea, puedo ayudar a convertir esto en una plantilla práctica o sugerir los rubros comunes para su tipo de negocio; para eso necesitaría más detalles sobre su actividad y gastos habituales.  \n\n[fuente: finance_docs/03_presupuesto.md]",
+      "retrieved_docs": [
+        {
+          "source": "finance_docs/03_presupuesto.md",
+          "score": 0.4663,
+          "snippet": "=== Presupuesto de tesorería === Se formula con la estimación prevista de fondos disponibles en caja, bancos y valores de fácil realización. También se denomina presupuesto de caja o de efectivo porque consolida las diversas transacciones relacionadas con la entrada de fondos mon"
+        },
+        {
+          "source": "finance_docs/03_presupuesto.md",
+          "score": 0.4331,
+          "snippet": "El presupuesto es el cálculo, la planificación y la formulación anticipada de los ingresos y gastos de una actividad económica. Es un plan de acción dirigido a cumplir con un objetivo previsto, expresado en términos financieros, el cual debe cumplirse en determinado tiempo, por l"
+        },
+        {
+          "source": "finance_docs/03_presupuesto.md",
+          "score": 0.4087,
+          "snippet": "Se elaboran a partir de los gastos y costos en que incurrirá la empresa o persona, luego que se han estimado dichos elementos del presupuesto se procede a proyectar los ingresos. La razón por la cual se inicia su elaboración a partir de los gastos, se fundamenta en primera medida"
+        },
+        {
+          "source": "finance_docs/03_presupuesto.md",
+          "score": 0.3983,
+          "snippet": "== Funciones de los presupuestos. == La principal función de los presupuestos se relaciona con el control financiero de la organización. El control presupuestario es el proceso de descubrir qué es lo que se está haciendo, comparando los resultados con sus datos previamente presup"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_009",
+      "timestamp": "2026-03-16T08:21:48.342465Z",
+      "query": "Necesito orientación sobre teletrabajo y seguridad digital en casa.",
+      "expected_intent": "hr",
+      "predicted_intent": "tech",
+      "routing_confidence": 0.9,
+      "final_answer": "Con el contexto recuperado puedo decir lo siguiente:\n\n- La seguridad informática (ciberseguridad) se enfoca en la protección de la infraestructura computacional y, especialmente, de la información que reside en equipos o circula por redes. Para ello existen estándares, protocolos, métodos, reglas, herramientas y leyes destinados a minimizar riesgos.\n- La ciberseguridad abarca software (bases de datos, metadatos, archivos), hardware, y redes de computadoras, y todo aquello que la organización valore como crítico.\n- Una salida profesional relacionada es el administrador de seguridad de red, cuya función principal es proteger la infraestructura de redes frente a amenazas y accesos no autorizados.\n\nEl contexto proporcionado NO ALCANZA para ofrecer orientación práctica y concreta sobre teletrabajo y seguridad digital en casa (por ejemplo: medidas específicas, configuraciones de VPN, buenas prácticas para Wi‑Fi doméstico, uso de MFA, gestión de dispositivos, o listas de verificación). Para darte una guía útil necesito que me digas más detalles, por favor indícame:\n\n- ¿Trabajas con equipos gestionados por la empresa o con dispositivos personales?\n- ¿Qué sistemas operativos usas (Windows, macOS, Linux, Android, iOS)?\n- ¿Tu empresa exige o provee VPN o acceso remoto específico?\n- ¿Compartes la red doméstica con otras personas o dispositivos IoT?\n- ¿Quieres una lista de comprobación general, pasos técnicos detallados, o políticas a recomendar para la empresa?\n\nResponde con esos datos y te preparo una orientación práctica y aplicable.\n\n[fuente: tech_docs/02_ciberseguridad.md]\n[fuente: tech_docs/03_seguridad-informática.md]",
+      "retrieved_docs": [
+        {
+          "source": "tech_docs/02_ciberseguridad.md",
+          "score": 0.2784,
+          "snippet": "hola ​La seguridad informática, también conocida como ciberseguridad,​ es el área relacionada con la informática y la telemática que se enfoca en la protección de la infraestructura computacional y todo lo vinculado con la misma, y especialmente la información contenida en una co"
+        },
+        {
+          "source": "tech_docs/03_seguridad-informática.md",
+          "score": 0.2784,
+          "snippet": "hola ​La seguridad informática, también conocida como ciberseguridad,​ es el área relacionada con la informática y la telemática que se enfoca en la protección de la infraestructura computacional y todo lo vinculado con la misma, y especialmente la información contenida en una co"
+        },
+        {
+          "source": "tech_docs/03_seguridad-informática.md",
+          "score": 0.2713,
+          "snippet": "== Salidas profesionales de Ciberseguridad o Seguridad Informática == Las salidas profesionales o laborales de Ciberseguridad son muy variadas y cada vez más demandadas debido a los cambios continuos en plena era digital y debido a los constantes ataques que diariamente sufren em"
+        },
+        {
+          "source": "tech_docs/02_ciberseguridad.md",
+          "score": 0.2711,
+          "snippet": "== Salidas profesionales de Ciberseguridad o Seguridad Informática == Las salidas profesionales o laborales de Ciberseguridad son muy variadas y cada vez más demandadas debido a los cambios continuos en plena era digital y debido a los constantes ataques que diariamente sufren em"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_010",
+      "timestamp": "2026-03-16T08:22:16.250886Z",
+      "query": "Tengo dudas sobre horas extra y su impacto en la nómina.",
+      "expected_intent": "hr",
+      "predicted_intent": "hr",
+      "routing_confidence": 0.95,
+      "final_answer": "Resumen aplicable según la normativa y prácticas descritas en el contexto:\n\n- Las horas extraordinarias deben abonarse adicionalmente y con un valor superior al de la jornada ordinaria; además existen límites legales de jornada y excepciones, y hay consecuencias si se sobrepasan esos límites [fuente: hr_docs/02_derecho-laboral.md].\n- En la nómina hay que separar las horas ordinarias de las horas extraordinarias y aplicar la tarifa correspondiente a cada categoría; la nómina debe mostrar nombres, remuneraciones, número de horas trabajadas y deducciones [fuente: hr_docs/05_nómina.md].\n- Las remuneraciones por horas extra forman parte del total devengado y se tienen en cuenta para calcular las bases de cotización por contingencias (comunes y profesionales), incluyéndose la base de horas extras; sobre esas bases se aplican los porcentajes legales para las deducciones correspondientes [fuente: hr_docs/05_nómina.md].\n- El salario base normalmente lo fija el convenio colectivo; las pagas extras pueden prorratearse y las pagas extras que indique el convenio se incluyen en el cómputo del devengado anual para calcular la base de cotización mensual [fuente: hr_docs/05_nómina.md].\n\nLo que no puedo calcular con el contexto disponible:\n- El importe exacto que deben abonarle por horas extra en su nómina ni el efecto preciso sobre retenciones y cotizaciones, porque falta información concreta (tarifa aplicable por hora extra, número de horas extra, salario base, si las pagas extra están prorrateadas, y el convenio o país aplicable para conocer porcentajes y límites).\n\nSi quiere que le haga un cálculo o una estimación, por favor facilite:\n1) País y convenio aplicable (o confirmar que es España).  \n2) Salario base (mensual bruto) y si las pagas extra están prorrateadas.  \n3) Número de horas ordinarias y número de horas extraordinarias en el periodo de nómina.  \n4) Tipo de tarifa o plus por horas extra si lo conoce (p. ej. 150% de la hora ordinaria); si no, puedo indicar cómo proceder según lo habitual.  \n5) Percepción de otras cifras relevantes (pagas extras devengadas, deducciones habituales, etc.).\n\nReferencias:\n[fuente: hr_docs/02_derecho-laboral.md]  \n[fuente: hr_docs/05_nómina.md]",
+      "retrieved_docs": [
+        {
+          "source": "hr_docs/02_derecho-laboral.md",
+          "score": 0.4327,
+          "snippet": "Comúnmente, las jornadas extraordinarias deben pagarse adicional y con un valor monetario superior a la jornada usual. Además, cada ordenamiento jurídico impone un límite de duración a la jornada, establece las excepciones a la regla general y dispone cuáles son las consecuencias"
+        },
+        {
+          "source": "hr_docs/05_nómina.md",
+          "score": 0.3854,
+          "snippet": "Salario base: fijado por el convenio. Percepciones no salariales: dietas, plus de transporte, indemnizaciones, seguros médicos. Pagas extra: prorrateadas por meses según permanencia de alta en la Empresa, y según señalan los convenios colectivos laborales las pagas extras pueden"
+        },
+        {
+          "source": "hr_docs/05_nómina.md",
+          "score": 0.3617,
+          "snippet": "Existen pasos fundamentales que son comunes en la mayoría de las organizaciones. Uno de esos pasos, que se ejecuta al final de cada período de pago, consiste en la preparación de la nómina, debe mostrar los nombres y remuneraciones de todos los trabajadores así como sus deduccion"
+        },
+        {
+          "source": "hr_docs/05_nómina.md",
+          "score": 0.3185,
+          "snippet": "Contingencias: Cálculo de las bases de cotización por contingencias comunes y por contingencias profesionales, también la base de horas extras, etc. La base de cotización mensual se obtiene como regla general del total devengado anual incluyendo las pagas extras que señale el con"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 9
+    },
+    {
+      "run_id": "run_011",
+      "timestamp": "2026-03-16T08:22:46.905699Z",
+      "query": "¿Qué controles básicos recomienda TI para proteger cuentas corporativas?",
+      "expected_intent": "tech",
+      "predicted_intent": "tech",
+      "routing_confidence": 0.95,
+      "final_answer": "Con base en la documentación proporcionada, estos son controles básicos recomendados para proteger cuentas corporativas:\n\n- Autenticación multifactor (MFA): habilitar MFA obligatoria para accesos a cuentas corporativas (parte esencial de Gestión de Identidad y Acceso).\n- Gestión de identidades centralizada: usar un sistema de gestión de identidades para controlar creación, modificación y revocación de cuentas y credenciales.\n- Control de acceso basado en roles (RBAC) y principio de privilegio mínimo: asignar permisos según rol y reducir privilegios innecesarios.\n- Mantener soluciones activas y actualizadas: aplicar parches y mantener activas las soluciones de seguridad y los sistemas operativos.\n- Higiene del usuario y políticas de uso: prohibir operaciones comerciales en equipos públicos o en redes abiertas; capacitar a usuarios para seguir estas reglas.\n- Verificación de contenido sospechoso: verificar y evitar descargar archivos adjuntos o enlaces de mensajes sospechosos.\n- Criptografía: proteger comunicaciones y datos sensibles con técnicas criptográficas (cifrado, pruebas de autenticación y/o firmas digitales) cuando corresponda.\n- Seguridad de aplicaciones: aplicar pruebas de penetración y análisis de código estático a las aplicaciones que manejan credenciales o datos sensibles.\n- Almacenamiento y control de documentos: centralizar gestión documental (DMS) en el Data Center para controlar acceso y protección de información.\n\nSi desea, puedo convertir esto en una lista de verificación operativa con pasos concretos de implementación.  \n[fuente: tech_docs/02_ciberseguridad.md] [fuente: tech_docs/03_seguridad-informática.md]",
+      "retrieved_docs": [
+        {
+          "source": "tech_docs/02_ciberseguridad.md",
+          "score": 0.3657,
+          "snippet": "Seguridad de aplicaciones Principalmente se centra en asegurar que las aplicaciones sean seguras contra vulnerabilidades y ataques (Pruebas de penetración, análisis de código estático)  Criptografía Con usó de técnicas matemáticas se asegura la información y las comunicaciones me"
+        },
+        {
+          "source": "tech_docs/03_seguridad-informática.md",
+          "score": 0.3657,
+          "snippet": "Seguridad de aplicaciones Principalmente se centra en asegurar que las aplicaciones sean seguras contra vulnerabilidades y ataques (Pruebas de penetración, análisis de código estático)  Criptografía Con usó de técnicas matemáticas se asegura la información y las comunicaciones me"
+        },
+        {
+          "source": "tech_docs/02_ciberseguridad.md",
+          "score": 0.3543,
+          "snippet": "Mantener las soluciones activadas y actualizadas. Evitar realizar operaciones comerciales en computadoras de uso público o en redes abiertas. Verificar los archivos adjuntos de mensajes sospechosos y evitar su descarga en caso de duda. DMS en el Data Center.   == Análisis de ries"
+        },
+        {
+          "source": "tech_docs/03_seguridad-informática.md",
+          "score": 0.3543,
+          "snippet": "Mantener las soluciones activadas y actualizadas. Evitar realizar operaciones comerciales en computadoras de uso público o en redes abiertas. Verificar los archivos adjuntos de mensajes sospechosos y evitar su descarga en caso de duda. DMS en el Data Center.   == Análisis de ries"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    },
+    {
+      "run_id": "run_012",
+      "timestamp": "2026-03-16T08:23:20.756727Z",
+      "query": "¿Qué indicadores financieros básicos sirven para evaluar liquidez?",
+      "expected_intent": "finance",
+      "predicted_intent": "finance",
+      "routing_confidence": 0.98,
+      "final_answer": "Según el contexto proporcionado, los indicadores básicos para evaluar la liquidez son:\n\n- Liquidez inmediata (razón de liquidez inmediata): Tesorería / Pasivo circulante. Mide la capacidad de la empresa para afrontar, con el efectivo disponible (caja, saldos en bancos e inversiones de corto plazo), las deudas que vencen en el próximo año. [fuente: finance_docs/08_liquidez.md]\n\n- Fondo de maniobra (Capital de Trabajo Neto): Activos corrientes − Pasivos corrientes. Es la medida de la liquidez general (no sólo tesorería), considerando caja, bancos, cuentas por cobrar, inventarios e inversiones de corto plazo; indica la capacidad de cubrir obligaciones de corto plazo desde la causación contable. [fuente: finance_docs/08_liquidez.md]\n\n- Flujos de caja operacionales: análisis de los cobros y pagos de la actividad operativa para anticipar saldos de efectivo. Útil porque una empresa puede ser rentable y aun así tener problemas de liquidez; los flujos permiten prever necesidades de efectivo y evaluar viabilidad de proyectos. [fuente: finance_docs/02_flujo-de-caja.md]\n\nTambién es importante distinguir liquidez (capital de trabajo neto, concepto de causación) de tesorería (efectivo y activos convertibles de inmediato). Si quieres, puedo calcular cualquiera de estos indicadores si me proporcionas los datos (tesorería, activos corrientes, pasivos corrientes y/o flujos de caja operativos). [fuente: finance_docs/08_liquidez.md]",
+      "retrieved_docs": [
+        {
+          "source": "finance_docs/08_liquidez.md",
+          "score": 0.6115,
+          "snippet": "El análisis financiero proporciona fórmulas sencillas para medir el grado de liquidez de la empresa, que siempre habrá de guardar una estrecha relación con su cifra de deudas a corto plazo. La razón de «liquidez inmediata», calculado como Tesorería / Pasivo Circulante es una medi"
+        },
+        {
+          "source": "finance_docs/02_flujo-de-caja.md",
+          "score": 0.5645,
+          "snippet": "Problemas de liquidez. El ser rentable no significa necesariamente poseer liquidez. Una compañía puede tener problemas de efectivo, aun siendo rentable. Por lo tanto, permite anticipar los saldos en dinero. Para analizar la viabilidad de proyectos de inversión, los flujos de fond"
+        },
+        {
+          "source": "finance_docs/08_liquidez.md",
+          "score": 0.4498,
+          "snippet": "Muy importante diferenciar liquidez de tesorería. La liquidez en el mundo de las Finanzas Corporativas corresponde al Capital de Trabajo Neto = Activos corrientes - Pasivos corrientes, es un concepto de causación, es decir se registran las transacciones correspondientes en el mom"
+        },
+        {
+          "source": "finance_docs/08_liquidez.md",
+          "score": 0.4382,
+          "snippet": "La liquidez, en economía, representa la cualidad de los activos para ser convertidos en dinero efectivo de forma inmediata sin pérdida significativa de su valor.​​ De tal manera que cuanto más fácil es convertir un activo en dinero se dice que es más líquido. Por definición el ac"
+        }
+      ],
+      "langfuse_trace_id": null,
+      "score_1_to_10": 8
+    }
+  ]
+}
